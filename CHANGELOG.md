@@ -4,6 +4,11 @@
 
 Breaking changes:
 
+- `Array` function now returns error for unsupported types (snowflakedb/gosnowflake#1693).
+- `WithMultiStatement` does not return error anymore (snowflakedb/gosnowflake#1693).
+- `WithOriginalTimestamp` is removed, use `WithArrowBatchesTimestampOption(UseOriginalTimestamp)` instead (snowflakedb/gosnowflake#1693).
+- `WithMapValuesNullable` and `WithArrayValuesNullable` combined into one option `WithEmbeddedValuesNullable` (snowflakedb/gosnowflake#1693).
+
 ## Upcoming Release
 
 Bug fixes:
